@@ -1,6 +1,6 @@
 {
-  "name": "Little by Little",
-  "short_name": "Little by Little",
+  "name": "Daymark",
+  "short_name": "Daymark",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
